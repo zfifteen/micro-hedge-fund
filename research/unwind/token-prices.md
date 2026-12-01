@@ -1,8 +1,8 @@
-# Token prices and GPU rental — 2026-11-30
+# Token prices and GPU rental — 2026-12-01
 
 **Measured** = official provider rate cards and the named CCIR series. **Hypothesis** = secondary commentary or volume-offset inference.
 
-As-of: official cards as of 2026-11-30 00:00 ET. CCIR stamp 2026-11-28 07:30 ET.
+As-of: official cards as of 2026-12-01 00:00 ET. CCIR stamp 2026-11-29 07:30 ET.
 
 ## Official flagship cards (Measured)
 
@@ -11,8 +11,8 @@ OpenAI (developers.openai.com/api/docs/pricing):
 - GPT-6 Astra: $10 / $50
 - GPT-6.1 Sol: $2 / $10
 - GPT-6 Luna: $0.10 / $0.50
-- GPT-5.6 Sol promotional $4 / $20 through at least 2026-11-30
-- gpt-rosalind-research: $5 / $25, approved program, billing started 2026-10-05
+- GPT-5.6 Sol promotional ended 2026-11-30
+- gpt-rosalind-research: $5 / $25 or higher on specialized, approved program
 
 Anthropic:
 - Claude Opus 5.5: $4 / $20
@@ -21,25 +21,25 @@ Anthropic:
 - Claude Fable 5.1: $10 / $50
 
 Google:
-- Gemini 4 Argon: $2 / $10 through 2026-11-30, then $4 / $20
+- Gemini 4 Argon: $4 / $20 from 2026-12-01 (was $2 / $10 through 2026-11-30)
 - Gemini 3.8 Flash: $0.75 / $3.75 through 2026-12-31
 
 xAI:
 - Grok 4.7: $2 / $6 below 200k
 
-No cheap-tier list cut on this pass. Cheap-tier names remain on first-party cards. No primary volume offset printed.
+No cheap-tier list cut on this pass. Cheap-tier names remain on first-party cards. Argon step-up is mid-tier scheduled. No primary volume offset printed.
 
 ## GPU rental — CCIR (Measured)
 
-Stamp 2026-11-28 07:30 ET, guaranteed on-demand U.S. & Europe:
+Stamp 2026-11-29 07:30 ET, guaranteed on-demand U.S. & Europe:
 
 | Silicon | Hyperscaler | Neocloud | Marketplace |
 | --- | ---: | ---: | ---: |
-| H100 | 11.25 | 3.37 | 2.34 |
-| H200 | 10.30 | 5.40 | 4.24 |
-| B200 | 14.24 | 8.68 | 5.98 |
+| H100 | 11.25 | 3.37 | 2.67 |
+| H200 | 10.30 | 5.40 | 4.29 |
+| B200 | 14.24 | 8.68 | 7.36 |
 
-Neocloud H100 unchanged from the 2026-11-27 cell. Marketplace H100 printed $2.34. Still inside the cheap band. Interruptible neocloud H100 $2.04.
+Neocloud H100 unchanged from the 2026-11-28 cell. Marketplace H100 printed $2.67. Still inside the cheap band. Interruptible neocloud H100 $2.04.
 
 ## Notes
 
