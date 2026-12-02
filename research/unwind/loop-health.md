@@ -1,20 +1,20 @@
-# Loop health — 2026-12-01
+# Loop health — 2026-12-02
 
 Danger level: **4 Fragile** — held from prior letter.
 
-**Measured** inputs: official rate cards, CCIR series (stamp 2026-11-29), cash closes on 2026-11-30. **Hypothesis**: pipeline commentary, residual-value restatement talk, broader guarantee-book figures from commentary.
+**Measured** inputs: official rate cards, CCIR series (stamp 2026-11-30), cash closes on 2026-12-01. **Hypothesis**: pipeline commentary, residual-value restatement talk, broader guarantee-book figures from commentary.
 
 ## What printed
 
-- Hub: NVDA closed $152.55 on 2026-11-30, ~35.5% below mid-May high $236.54. SOX closed 9,438.71, ~35.6% below June high ~14,655. Still past the 15% hub line.
-- Rim: CRWV closed $47.96, ~65.2% below 52-week high ~$138. Unsecured notes near 15-17% yield. No missed payment found. Q3 revenue $3.66B, backlog $132.5B, 2026 guide raised.
-- Tokens: flagship lists held on the cheap tier. Cheap Haiku 5.5 still $0.10/$0.50 on Anthropic card. GPT-6 Luna still $0.10/$0.50. Gemini 4 Argon moved to $4/$20 as scheduled 1 Dec. Grok 4.7 still $2/$6.
-- Rental: CCIR 2026-11-29 neocloud H100 $3.37 (unchanged), marketplace $2.67, hyperscaler $11.25. Still cheap band. H200 neocloud $5.40, marketplace $4.29. B200 neocloud $8.68, marketplace $7.36.
+- Hub: NVDA closed $156.67 on 2026-12-01, ~33.8% below mid-May high $236.54. SOX closed 9,883.19, ~32.6% below June high ~14,655. Still past the 15% hub line.
+- Rim: CRWV closed $51.03, ~63.0% below 52-week high ~$138. Unsecured notes near 15-17% yield. No missed payment found. Q3 revenue $3.66B, backlog $132.5B, 2026 guide raised.
+- Tokens: flagship lists held on the cheap tier. Cheap Haiku 5.5 still $0.10/$0.50 on Anthropic card. GPT-6 Luna still $0.10/$0.50. Gemini 4 Argon at $4/$20. Grok 4.7 still $2/$6.
+- Rental: CCIR 2026-11-30 neocloud H100 $3.37 (unchanged), marketplace $2.64, hyperscaler $11.25. Still cheap band. H200 neocloud $5.40, marketplace $4.70. B200 neocloud $8.68, marketplace $7.36.
 - Circular paper: August residual-value cap $105B still filed. No draw. Commentary places broader guarantee book near $118B as of late October with zero payments. No hyperscaler capex cut.
 
 ## Why the score holds at 4
 
-The conversion rate did not recover. The hub mark closed still past fifteen percent under the May high while capital-spending guides remain up. That is the equity-mark condition this letter has used for Fragile. Cheap token names and cheap neocloud hours remain live, and the marketplace hour stayed inside the cheap band. No guarantee was drawn. No rim payment was missed. Monday’s bounce is not a change in the conversion rate or the stock of promises. That combination is Fragile, not Stressed and not Unwinding.
+The conversion rate did not recover. The hub mark closed still past fifteen percent under the May high while capital-spending guides remain up. That is the equity-mark condition this letter has used for Fragile. Cheap token names and cheap neocloud hours remain live, and the marketplace hour stayed inside the cheap band. No guarantee was drawn. No rim payment was missed. Tuesday’s bounce is not a change in the conversion rate or the stock of promises. That combination is Fragile, not Stressed and not Unwinding.
 
 A named guarantee restatement, a rim miss, or another large cheap-tier cut without volume offset would keep the score at four or move it higher. A draw on the residual-value cap, a hyperscaler capex cut, or a hub credit event would move it to 5.
 
