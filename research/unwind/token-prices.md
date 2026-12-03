@@ -1,8 +1,8 @@
-# Token prices and GPU rental — 2026-12-02
+# Token prices and GPU rental — 2026-12-03
 
 **Measured** = official provider rate cards and the named CCIR series. **Hypothesis** = secondary commentary or volume-offset inference.
 
-As-of: official cards as of 2026-12-02 00:00 ET. CCIR stamp 2026-11-30 07:30 ET.
+As-of: official cards as of 2026-12-03 00:00 ET. CCIR stamp 2026-12-01 07:30 ET.
 
 ## Official flagship cards (Measured)
 
@@ -11,7 +11,6 @@ OpenAI (developers.openai.com/api/docs/pricing):
 - GPT-6 Astra: $10 / $50
 - GPT-6.1 Sol: $2 / $10
 - GPT-6 Luna: $0.10 / $0.50
-- GPT-5.6 Sol promotional ended 2026-11-30
 - gpt-rosalind-research: $5 / $25 or higher on specialized, approved program
 
 Anthropic:
@@ -31,15 +30,15 @@ No cheap-tier list cut on this pass. Cheap-tier names remain on first-party card
 
 ## GPU rental — CCIR (Measured)
 
-Stamp 2026-11-30 07:30 ET, guaranteed on-demand U.S. & Europe:
+Stamp 2026-12-01 07:30 ET, guaranteed on-demand U.S. & Europe:
 
 | Silicon | Hyperscaler | Neocloud | Marketplace |
 | --- | ---: | ---: | ---: |
-| H100 | 11.25 | 3.37 | 2.64 |
-| H200 | 10.30 | 5.40 | 4.70 |
-| B200 | 14.24 | 8.68 | 7.36 |
+| H100 | 11.25 | 3.37 | 2.57 |
+| H200 | 10.30 | 5.40 | 4.50 |
+| B200 | 14.24 | 8.72 | 7.36 |
 
-Neocloud H100 unchanged from the 2026-11-29 cell. Marketplace H100 printed $2.64. Still inside the cheap band. Interruptible neocloud H100 $2.04.
+Neocloud H100 unchanged from the 2026-11-30 cell. Marketplace H100 printed $2.57. Still inside the cheap band. Interruptible neocloud H100 $2.15.
 
 ## Notes
 
