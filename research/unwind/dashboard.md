@@ -1,18 +1,18 @@
-# Dashboard — ten-number panel — 2026-12-04
+# Dashboard — ten-number panel — 2026-12-05
 
-**Measured** unless labeled Hypothesis. As-of cash 2026-12-03 close / rental 2026-12-02 CCIR stamp / cards as of 2026-12-04.
+**Measured** unless labeled Hypothesis. As-of cash 2026-12-04 close / rental 2026-12-03 CCIR stamp / cards as of 2026-12-05.
 
-1. NVDA close: $150.57 (Measured, 2026-12-03)
-2. NVDA vs May high $236.54: −36.3% (Measured)
-3. SOX close: 10,002.29 (Measured, 2026-12-03)
-4. SOX vs June high ~14,655: −31.7% (Measured)
-5. CRWV close: $54.62 (Measured, 2026-12-03)
-6. CRWV vs 52-week high ~$138: −60.4% (Measured)
-7. CCIR neocloud H100: $3.37 (Measured, 2026-12-02 stamp)
+1. NVDA close: $138.81 (Measured, 2026-12-04)
+2. NVDA vs May high $236.54: −41.3% (Measured)
+3. SOX close: ~9,442 (Measured, 2026-12-04)
+4. SOX vs June high ~14,655: ~−35.6% (Measured)
+5. CRWV close: $47.94 (Measured, 2026-12-04)
+6. CRWV vs 52-week high ~$138: ~−65.3% (Measured)
+7. CCIR neocloud H100: $3.37 (Measured, 2026-12-03 stamp)
 8. OpenAI GPT-6 Luna list: $0.10 / $0.50 (Measured, official card)
 9. Anthropic Claude Haiku 5.5 list: $0.10 / $0.50 up to 100k (Measured, official card)
 10. Danger level: 4 Fragile (synthesis of Measured inputs above; held)
 
-Hypothesis notes: pipeline residual-value language, broader guarantee-book figures from commentary, volume offset on cheap tier (none primary), Mag7 weight trajectory, CoreWeave chip-backed loan syndication demand.
+Hypothesis notes: pipeline residual-value language, broader guarantee-book figures from commentary, volume offset on cheap tier (none primary), Mag7 weight trajectory, CoreWeave chip-backed loan syndication demand, delayed 10-Q reports at the hub.
 
-No new circular paper funded or drawn on this pass. No capex guide cut. No rim payment miss. Thursday cash session printed a hub hold; latest rental stamp holds with marketplace H100 unchanged and still cheap.
+No new circular paper funded or drawn on this pass. No capex guide cut. No rim payment miss. Friday cash session printed a hub decline; latest rental stamp holds with marketplace H100 slightly lower and still cheap.
