@@ -1,8 +1,8 @@
-# Token prices and GPU rental — 2026-12-07
+# Token prices and GPU rental — 2026-12-08
 
 **Measured** = official provider rate cards and the named CCIR series. **Hypothesis** = secondary commentary or volume-offset inference.
 
-As-of: official cards as of 2026-12-07 00:00 ET. CCIR stamp 2026-12-05 07:30 ET.
+As-of: official cards as of 2026-12-08 00:00 ET. CCIR stamp 2026-12-05 07:30 ET. No newer rental stamp confirmed.
 
 ## Official flagship cards (Measured)
 
@@ -20,13 +20,13 @@ Anthropic:
 - Claude Fable 5.2: $8 / $40
 
 Google:
-- Gemini 4 Argon: $4 / $20 from 2026-12-01 (was $2 / $10 through 2026-11-30)
+- Gemini 4 Carbon: $4 / $20
 - Gemini 3.8 Flash: $0.75 / $3.75 through 2026-12-31
 
 xAI:
 - Grok 4.7: $2 / $6 below 200k
 
-No cheap-tier list cut on this pass. Cheap-tier names remain on first-party cards. Argon step-up is mid-tier scheduled. No primary volume offset printed.
+No cheap-tier list cut on this pass. Cheap-tier names remain on first-party cards. Mid-tier step-up is scheduled. No primary volume offset printed.
 
 ## GPU rental — CCIR (Measured)
 
@@ -38,7 +38,7 @@ Stamp 2026-12-05 07:30 ET, guaranteed on-demand U.S. & Europe:
 | H200 | 10.30 | 5.40 | 5.10 |
 | B200 | 14.24 | 8.57 | 7.09 |
 
-Neocloud H100 unchanged from the 2026-12-03 cell. Marketplace H100 printed $2.77. Still inside the cheap band. Interruptible neocloud H100 $2.15.
+Neocloud H100 unchanged from the 2026-12-03 cell. Marketplace H100 printed $2.77. Still inside the cheap band. Interruptible neocloud H100 $2.15. No newer stamp confirmed on this pass.
 
 ## Notes
 
