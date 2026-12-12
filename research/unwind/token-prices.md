@@ -1,8 +1,8 @@
-# Token prices and GPU rental — 2026-12-11
+# Token prices and GPU rental — 2026-12-12
 
 **Measured** = official provider rate cards and the named CCIR series. **Hypothesis** = secondary commentary or volume-offset inference.
 
-As-of: official cards as of 2026-12-11 00:00 ET. CCIR stamp 2026-12-10 07:30 ET.
+As-of: official cards as of 2026-12-12 00:00 ET. CCIR stamp 2026-12-11 07:30 ET.
 
 ## Official flagship cards (Measured)
 
@@ -30,15 +30,15 @@ No cheap-tier list cut on this pass. Cheap-tier names remain on first-party card
 
 ## GPU rental — CCIR (Measured)
 
-Stamp 2026-12-10 07:30 ET, guaranteed on-demand U.S. & Europe:
+Stamp 2026-12-11 07:30 ET, guaranteed on-demand U.S. & Europe:
 
 | Silicon | Hyperscaler | Neocloud | Marketplace |
 | --- | ---: | ---: | ---: |
-| H100 | 11.25 | 3.35 | 3.00 |
-| H200 | 10.30 | 5.40 | 4.92 |
-| B200 | 14.24 | 8.60 | 7.17 |
+| H100 | 11.25 | 3.39 | 2.75 |
+| H200 | 10.30 | 5.40 | 4.39 |
+| B200 | 14.24 | 8.59 | 7.31 |
 
-Neocloud H100 printed $3.35. Marketplace H100 printed $3.00. Still inside the cheap band. Interruptible neocloud H100 near $2.32. No newer stamp confirmed on this pass.
+Neocloud H100 printed $3.39. Marketplace H100 printed $2.75. Still inside the cheap band. Interruptible neocloud H100 near $2.22. No newer stamp confirmed on this pass.
 
 ## Notes
 
