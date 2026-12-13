@@ -1,8 +1,8 @@
-# Token prices and GPU rental — 2026-12-12
+# Token prices and GPU rental — 2026-12-13
 
 **Measured** = official provider rate cards and the named CCIR series. **Hypothesis** = secondary commentary or volume-offset inference.
 
-As-of: official cards as of 2026-12-12 00:00 ET. CCIR stamp 2026-12-11 07:30 ET.
+As-of: official cards as of 2026-12-13 00:00 ET. CCIR stamp 2026-12-11 07:30 ET. No newer stamp confirmed.
 
 ## Official flagship cards (Measured)
 
