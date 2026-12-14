@@ -1,6 +1,6 @@
-# Dashboard — ten-number panel — 2026-12-13
+# Dashboard — ten-number panel — 2026-12-14
 
-**Measured** unless labeled Hypothesis. As-of cash 2026-12-11 close / rental 2026-12-11 CCIR stamp / cards as of 2026-12-13.
+**Measured** unless labeled Hypothesis. As-of cash 2026-12-11 close / rental 2026-12-13 CCIR stamp / cards as of 2026-12-14.
 
 1. NVDA close: $127.53 (Measured, 2026-12-11)
 2. NVDA vs May high $236.54: −46.1% (Measured)
@@ -8,7 +8,7 @@
 4. SOX vs June high ~14,655: ~−37.4% (Measured)
 5. CRWV close: $40.75 (Measured, 2026-12-11)
 6. CRWV vs 52-week high ~$138: ~−70.5% (Measured)
-7. CCIR neocloud H100: $3.39 (Measured, 2026-12-11 stamp; no newer confirmed)
+7. CCIR neocloud H100: $3.39 (Measured, 2026-12-13 stamp; no newer confirmed)
 8. OpenAI GPT-6 Luna list: $0.10 / $0.50 (Measured, official card)
 9. Anthropic Claude Haiku 5.5 list: $0.10 / $0.50 up to 100k (Measured, official card)
 10. Danger level: 4 Fragile (synthesis of Measured inputs above; held)
