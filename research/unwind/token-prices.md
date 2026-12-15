@@ -1,8 +1,8 @@
-# Token prices and GPU rental — 2026-12-14
+# Token prices and GPU rental — 2026-12-15
 
 **Measured** = official provider rate cards and the named CCIR series. **Hypothesis** = secondary commentary or volume-offset inference.
 
-As-of: official cards as of 2026-12-14 06:00 ET. CCIR stamp 2026-12-13 07:30 ET. No newer stamp confirmed.
+As-of: official cards as of 2026-12-15 06:00 ET. CCIR stamp 2026-12-13 07:30 ET. No newer stamp confirmed.
 
 ## Official flagship cards (Measured)
 
@@ -21,6 +21,7 @@ Anthropic:
 
 Google:
 - Gemini 4 Carbon: $4 / $20
+- Gemini 4 Argon: deprecated; requests route to Carbon from 2026-12-15
 - Gemini 3.8 Flash: $0.75 / $3.75 through 2026-12-31
 
 xAI:
