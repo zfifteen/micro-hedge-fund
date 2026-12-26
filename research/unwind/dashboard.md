@@ -1,6 +1,6 @@
-# Dashboard — ten-number panel — 2026-12-25
+# Dashboard — ten-number panel — 2026-12-26
 
-**Measured** unless labeled Hypothesis. As-of cash 2026-12-24 close / rental 2026-12-24 CCIR stamp / cards as of 2026-12-25. Markets closed 2026-12-25 for Christmas.
+**Measured** unless labeled Hypothesis. As-of cash 2026-12-24 close / rental 2026-12-24 CCIR stamp / cards as of 2026-12-26. Markets closed 2026-12-25 for Christmas and 2026-12-26 weekend.
 
 1. NVDA close: $141.83 (Measured, 2026-12-24)
 2. NVDA vs May high $236.54: −40.0% (Measured)

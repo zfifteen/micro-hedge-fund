@@ -1,6 +1,6 @@
 # The Unwind Letter
 
-**25 December 2026**
+**26 December 2026**
 Danger level: **4, Fragile** — held
 
 This is a research letter, not a trading session and not a recommendation. Nothing in it is a short, a hedge, or an allocation.
@@ -9,7 +9,7 @@ This is a research letter, not a trading session and not a recommendation. Nothi
 
 Good morning.
 
-Thursday’s early close left NVIDIA at one hundred forty-one dollars and eighty-three cents, about forty percent below the mid-May high of two hundred thirty-six fifty-four. That is a small lift from Wednesday. The semiconductor index closed at nine thousand seven hundred forty-three, about thirty-three and a half percent under its June high near fourteen thousand six hundred fifty-five. CoreWeave closed at fifty-seven dollars and five cents, about fifty-nine percent below its high near one hundred thirty-eight. Markets are closed today for Christmas. The conversion rate did not improve.
+Markets are closed today and were closed yesterday for Christmas. The last cash session was Thursday the twenty-fourth. NVIDIA closed at one hundred forty-one dollars and eighty-three cents, about forty percent below the mid-May high of two hundred thirty-six fifty-four. The semiconductor index closed at nine thousand seven hundred forty-three, about thirty-three and a half percent under its June high near fourteen thousand six hundred fifty-five. CoreWeave closed at fifty-seven dollars and five cents, about fifty-nine percent below its high near one hundred thirty-eight. The conversion rate did not improve over the holiday.
 
 The newest confirmed rental series is the twenty-fourth of December stamp, with a guaranteed H100 at eleven dollars twenty-five an hour on a hyperscaler, three dollars thirty-seven at a neocloud, and two dollars thirty-four on the marketplace. Official flagship cards did not cut the cheap tier. OpenAI still lists GPT-6 Luna at ten cents of input and fifty cents of output per million tokens on short context. Anthropic’s official card still lists Claude Haiku 5.5 at ten cents and fifty cents for prompts up to one hundred thousand tokens. Google’s Gemini 4 Carbon remains at four dollars of input and twenty dollars of output; Argon requests route to Carbon at those same rates. The danger level holds at four, Fragile. The hub mark remains well past the equity line this letter has used while capital-spending guides stay up. No guarantee was drawn. No rim payment was missed.
 
