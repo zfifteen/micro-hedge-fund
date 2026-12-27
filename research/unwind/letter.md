@@ -1,6 +1,6 @@
 # The Unwind Letter
 
-**26 December 2026**
+**27 December 2026**
 Danger level: **4, Fragile** — held
 
 This is a research letter, not a trading session and not a recommendation. Nothing in it is a short, a hedge, or an allocation.
@@ -9,9 +9,9 @@ This is a research letter, not a trading session and not a recommendation. Nothi
 
 Good morning.
 
-Markets are closed today and were closed yesterday for Christmas. The last cash session was Thursday the twenty-fourth. NVIDIA closed at one hundred forty-one dollars and eighty-three cents, about forty percent below the mid-May high of two hundred thirty-six fifty-four. The semiconductor index closed at nine thousand seven hundred forty-three, about thirty-three and a half percent under its June high near fourteen thousand six hundred fifty-five. CoreWeave closed at fifty-seven dollars and five cents, about fifty-nine percent below its high near one hundred thirty-eight. The conversion rate did not improve over the holiday.
+Markets are closed today. The last cash session was Thursday the twenty-fourth. NVIDIA closed at one hundred forty-one dollars and eighty-three cents, about forty percent below the mid-May high of two hundred thirty-six fifty-four. The semiconductor index closed at nine thousand seven hundred forty-three, about thirty-three and a half percent under its June high near fourteen thousand six hundred fifty-five. CoreWeave closed at fifty-seven dollars and five cents, about fifty-nine percent below its high near one hundred thirty-eight. The conversion rate did not improve over the holiday weekend.
 
-The newest confirmed rental series is the twenty-fourth of December stamp, with a guaranteed H100 at eleven dollars twenty-five an hour on a hyperscaler, three dollars thirty-seven at a neocloud, and two dollars thirty-four on the marketplace. Official flagship cards did not cut the cheap tier. OpenAI still lists GPT-6 Luna at ten cents of input and fifty cents of output per million tokens on short context. Anthropic’s official card still lists Claude Haiku 5.5 at ten cents and fifty cents for prompts up to one hundred thousand tokens. Google’s Gemini 4 Carbon remains at four dollars of input and twenty dollars of output; Argon requests route to Carbon at those same rates. The danger level holds at four, Fragile. The hub mark remains well past the equity line this letter has used while capital-spending guides stay up. No guarantee was drawn. No rim payment was missed.
+The newest confirmed rental series is the twenty-fifth of December stamp, with a guaranteed H100 at eleven dollars twenty-five an hour on a hyperscaler, three dollars thirty-seven at a neocloud, and two dollars thirty-four on the marketplace. Official flagship cards did not cut the cheap tier. OpenAI still lists GPT-6 Luna at ten cents of input and fifty cents of output per million tokens on short context. Anthropic’s official card still lists Claude Haiku 5.5 at ten cents and fifty cents for prompts up to one hundred thousand tokens. Google’s Gemini 4 Carbon remains at four dollars of input and twenty dollars of output; Argon requests route to Carbon at those same rates. The danger level holds at four, Fragile. The hub mark remains well past the equity line this letter has used while capital-spending guides stay up. No guarantee was drawn. No rim payment was missed.
 
 ## Tokens and the conversion rate
 
@@ -21,15 +21,15 @@ Google’s card lists Gemini 4 Carbon at four dollars of input and twenty dollar
 
 ## The price of an hour
 
-The newest public CCIR series confirmed on this pass is stamped the twenty-fourth of December. The public ladder on that dated print shows a guaranteed H100 at eleven dollars twenty-five an hour on a hyperscaler, three dollars thirty-seven at a neocloud, and two dollars thirty-four on the marketplace. H200 printed ten thirty, five forty, and three ninety-six. B200 printed fourteen twenty-four, eight fifty-two, and six seventy-four. An interruptible H100 at a neocloud cleared near two dollars twenty-seven.
+The newest public CCIR series confirmed on this pass is stamped the twenty-fifth of December. The public ladder on that dated print shows a guaranteed H100 at eleven dollars twenty-five an hour on a hyperscaler, three dollars thirty-seven at a neocloud, and two dollars thirty-four on the marketplace. H200 printed ten thirty, five forty, and three ninety-seven. B200 printed fourteen twenty-four, eight fifty-three, and seven forty-nine. An interruptible H100 at a neocloud cleared near two dollars.
 
-The twenty-fourth’s neocloud H100 cell printed three dollars thirty-seven. The marketplace cell printed two dollars thirty-four. The hyperscaler cell held at eleven twenty-five. Holding inside the cheap band is still a price inside the cheap band. It is not a recovered conversion rate, and it is not a payment that cleared because tokens got more expensive. The first place this race becomes cash is not NVIDIA’s mark. It is a payment date at the rim.
+The twenty-fifth’s neocloud H100 cell printed three dollars thirty-seven. The marketplace cell printed two dollars thirty-four. The hyperscaler cell held at eleven twenty-five. Holding inside the cheap band is still a price inside the cheap band. It is not a recovered conversion rate, and it is not a payment that cleared because tokens got more expensive. The first place this race becomes cash is not NVIDIA’s mark. It is a payment date at the rim.
 
 | Silicon | Hyperscaler | Neocloud | Marketplace |
 | --- | ---: | ---: | ---: |
 | H100 | 11.25 | 3.37 | 2.34 |
-| H200 | 10.30 | 5.40 | 3.96 |
-| B200 | 14.24 | 8.52 | 6.74 |
+| H200 | 10.30 | 5.40 | 3.97 |
+| B200 | 14.24 | 8.53 | 7.49 |
 
 ## Circular paper and spender cash
 
@@ -53,7 +53,7 @@ The score moves to five if a residual-value guarantee is drawn, if a hyperscaler
 
 The score moves back to three only if the hub mark recovers inside the fifteen-percent line, mid-tier token prices stop falling, neocloud rental holds, and the circular book stops growing. A marketplace cell that stayed inside the cheap band is not that recovery. A Haiku name at ten cents is the other direction. A Thursday close is not that recovery either.
 
-Thursday’s cash and the twenty-fourth’s rental stamp confirmed a hub close about forty percent under the May high, a semiconductor index about thirty-three and a half percent under its June high, a rim equity mark still well under its high with unsecured notes at distressed yields, official flagship cards that held their cheap-tier lists, a cheap Haiku name still on the Anthropic card, and a rental series that left the neocloud H100 cell at three dollars thirty-seven and the marketplace cell at two dollars thirty-four. The conversion rate did not recover. A chip-backed loan that has not yet funded is not a residual-value draw. Commentary that future support will be more selective is not a filing.
+Thursday’s cash and the twenty-fifth’s rental stamp confirmed a hub close about forty percent under the May high, a semiconductor index about thirty-three and a half percent under its June high, a rim equity mark still well under its high with unsecured notes at distressed yields, official flagship cards that held their cheap-tier lists, a cheap Haiku name still on the Anthropic card, and a rental series that left the neocloud H100 cell at three dollars thirty-seven and the marketplace cell at two dollars thirty-four. The conversion rate did not recover. A chip-backed loan that has not yet funded is not a residual-value draw. Commentary that future support will be more selective is not a filing.
 
 ## The open question
 
