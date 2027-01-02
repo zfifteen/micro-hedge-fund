@@ -1,6 +1,6 @@
-# Dashboard — ten-number panel — 2027-01-01
+# Dashboard — ten-number panel — 2027-01-02
 
-**Measured** unless labeled Hypothesis. As-of cash 2026-12-31 close / rental 2026-12-31 CCIR stamp / cards as of 2027-01-01.
+**Measured** unless labeled Hypothesis. As-of cash 2026-12-31 close / rental 2026-12-31 CCIR stamp / cards as of 2027-01-02.
 
 1. NVDA close: $134.85 (Measured, 2026-12-31)
 2. NVDA vs May high $236.54: −43.0% (Measured)
